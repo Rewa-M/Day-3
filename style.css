@@ -1,0 +1,41 @@
+/* Styling for the whole page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe4e1; /* A soft, pinkish color */
+    text-align: center;
+    color: #333;
+}
+
+/* Header styling */
+header {
+    background-color: #ffb6c1; /* A brighter pink */
+    padding: 20px;
+    border-bottom: 3px solid #ff69b4;
+}
+
+h1 {
+    font-size: 3em;
+    color: #fff;
+    text-shadow: 2px 2px #ff69b4; /* Shadow effect */
+}
+
+/* Main content sections */
+section {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #ff69b4; /* Hot pink headings */
+}
+
+/* Footer styling */
+footer {
+    padding: 10px;
+    background-color: #ffb6c1;
+    color: #fff;
+}
